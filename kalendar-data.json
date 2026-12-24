@@ -1,5 +1,5 @@
 {
-  "version": "1.0.22",
+  "version": "1.0.23",
   "lastUpdated": "2026-12-24T11:11:00Z",
   "shifts": {
     "pocetniDatumiPoSmeni": {
@@ -24,6 +24,12 @@
     },
     {
       "smena": "C",
+      "datum": "2026-12-31",
+      "oznaka": "GO",
+      "opis": "Godišnji odmor"
+    },
+    {
+      "smena": "D",
       "datum": "2026-12-31",
       "oznaka": "GO",
       "opis": "Godišnji odmor"
