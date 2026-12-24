@@ -1,6 +1,6 @@
 {
-  "version": "1.0.15",
-  "lastUpdated": "2026-09-07T12:45:00Z",
+  "version": "1.0.16",
+  "lastUpdated": "2026-12-24T00:00:00Z",
   "shifts": {
     "pocetniDatumiPoSmeni": {
       "0": "2026-08-01",
@@ -9,19 +9,49 @@
       "3": "2026-07-29"
     },
     "pauzePoSmeni": {
-      "0": [{
+      "0": [
+        {
           "od": "2026-08-10",
           "do": "2026-08-20",
           "tip": "pauziraj"
-        }],
+        }
+      ],
       "1": [],
-      "2": [{
+      "2": [
+        {
           "od": "2026-08-25",
           "do": "2026-08-31",
           "tip": "pauziraj"
-        }],
+        }
+      ],
       "3": []
     }
   },
+  "posebniDani": [
+    {
+      "smena": "C",
+      "datum": "2027-01-02",
+      "oznaka": "DP",
+      "opis": "Državni praznik"
+    },
+    {
+      "smena": "C",
+      "datum": "2027-01-07",
+      "oznaka": "VP",
+      "opis": "Verski praznik"
+    },
+    {
+      "smena": "C",
+      "datum": "2027-01-08",
+      "oznaka": "SL",
+      "opis": "Slobodno neplaćeno"
+    },
+    {
+      "smena": "C",
+      "datum": "2027-01-20",
+      "oznaka": "GO",
+      "opis": "Godišnji odmor"
+    }
+  ],
   "notes": "Ažurirajte ovaj fajl kada se promene podaci o smenama. Povećajte version broj pri svakoj promeni."
 }
