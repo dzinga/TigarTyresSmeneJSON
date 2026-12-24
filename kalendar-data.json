@@ -1,5 +1,5 @@
 {
-  "version": "1.0.20",
+  "version": "1.0.21",
   "lastUpdated": "2026-12-24T09:42:00Z",
   "shifts": {
     "pocetniDatumiPoSmeni": {
@@ -9,21 +9,9 @@
       "3": "2026-07-29"
     },
     "pauzePoSmeni": {
-      "0": [
-        {
-          "od": "2026-08-10",
-          "do": "2026-08-20",
-          "tip": "pauziraj"
-        }
-      ],
+      "0": [],
       "1": [],
-      "2": [
-        {
-          "od": "2026-08-25",
-          "do": "2026-08-31",
-          "tip": "pauziraj"
-        }
-      ],
+      "2": [],
       "3": []
     }
   },
@@ -58,7 +46,6 @@
       "oznaka": "MS",
       "opis": "Mesecni sastanak"
     }
-    
   ],
   "notes": "Ažurirajte ovaj fajl kada se promene podaci o smenama. Povećajte version broj pri svakoj promeni."
 }
