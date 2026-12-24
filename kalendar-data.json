@@ -1,6 +1,6 @@
 {
-  "version": "1.0.28",
-  "lastUpdated": "2026-12-24T13:02:00Z",
+  "version": "1.0.30",
+  "lastUpdated": "2026-12-24T13:09:00Z",
   "shifts": {
     "pocetniDatumiPoSmeni": {
       "0": "2026-08-01",
@@ -15,97 +15,37 @@
       "3": []
     }
   },
-  "posebniDani": [
-    {
-      "smena": "A",
-      "datum": "2026-12-31",
-      "oznaka": "GO",
-      "opis": "Godišnji odmor"
-    },
-    {
-      "smena": "B",
-      "datum": "2026-12-31",
-      "oznaka": "GO",
-      "opis": "Godišnji odmor"
-    },
-    {
-      "smena": "C",
-      "datum": "2026-12-30",
-      "oznaka": "GO",
-      "opis": "Godišnji odmor"
-    },
-    {
-      "smena": "C",
-      "datum": "2026-12-31",
-      "oznaka": "GO",
-      "opis": "Godišnji odmor"
-    },    
-    {
-      "smena": "C",
-      "datum": "2027-01-02",
-      "oznaka": "DP",
-      "opis": "Državni praznik"
-    },
-    {
-      "smena": "C",
-      "datum": "2027-01-07",
-      "oznaka": "VP",
-      "opis": "Verski praznik"
-    },
-    {
-      "smena": "C",
-      "datum": "2027-01-08",
-      "oznaka": "SL",
-      "opis": "Slobodno neplaćeno"
-    },
-    {
-      "smena": "C",
-      "datum": "2027-01-20",
-      "oznaka": "GO",
-      "opis": "Godišnji odmor"
-    },
-    {
-      "smena": "C",
-      "datum": "2027-01-12",
-      "oznaka": "MS",
-      "opis": "Mesecni sastanak"
-    },
-    {
-      "smena": "C",
-      "datum": "2027-01-22",
-      "oznaka": "PA",
-      "opis": "PA"
-    },
-    {
-      "smena": "D",
-      "datum": "2027-01-01",
-      "oznaka": "DP",
-      "opis": "Drzavni pranik"
-    },
-    {
-      "smena": "D",
-      "datum": "2027-01-02",
-      "oznaka": "DP",
-      "opis": "Drzavni pranik"
-    },
-    {
-      "smena": "D",
-      "datum": "2027-01-07",
-      "oznaka": "VP",
-      "opis": "Verski praznik"
-    },
-    {
-      "smena": "D",
-      "datum": "2027-01-18",
-      "oznaka": "MS",
-      "opis": "Mesecni sastanak"
-    },
-    {
-      "smena": "D",
-      "datum": "2027-01-25",
-      "oznaka": "PA",
-      "opis": "PA"
-    }
-  ],
+  "posebniDani": {
+    "A": [
+      { "datum": "2026-12-31", "oznaka": "GO", "opis": "Godišnji odmor" },
+      { "datum": "2027-01-01", "oznaka": "DP", "opis": "Godišnji odmor" },
+      { "datum": "2027-01-02", "oznaka": "DP", "opis": "Državni praznik" },
+      { "datum": "2027-01-06", "oznaka": "SL", "opis": "Slobodno neplaćeno" },
+      { "datum": "2027-01-20", "oznaka": "GO", "opis": "Godišnji odmor" }
+    ],
+    "B": [
+      { "datum": "2026-12-31", "oznaka": "GO", "opis": "Godišnji odmor" },
+      { "datum": "2027-01-01", "oznaka": "DP", "opis": "Godišnji odmor" },
+      { "datum": "2027-01-07", "oznaka": "VP", "opis": "Verski praznik" }
+      { "datum": "2027-01-20", "oznaka": "GO", "opis": "Godišnji odmor" }
+    ],
+    "C": [
+      { "datum": "2026-12-30", "oznaka": "GO", "opis": "Godišnji odmor" },
+      { "datum": "2026-12-31", "oznaka": "GO", "opis": "Godišnji odmor" },
+      { "datum": "2027-01-02", "oznaka": "DP", "opis": "Državni praznik" },
+      { "datum": "2027-01-07", "oznaka": "VP", "opis": "Verski praznik" },
+      { "datum": "2027-01-08", "oznaka": "SL", "opis": "Slobodno neplaćeno" },
+      { "datum": "2027-01-12", "oznaka": "MS", "opis": "Mesecni sastanak" },
+      { "datum": "2027-01-20", "oznaka": "GO", "opis": "Godišnji odmor" },
+      { "datum": "2027-01-22", "oznaka": "PA", "opis": "PA" }
+    ],
+    "D": [
+      { "datum": "2027-01-01", "oznaka": "DP", "opis": "Državni praznik" },
+      { "datum": "2027-01-02", "oznaka": "DP", "opis": "Državni praznik" },
+      { "datum": "2027-01-07", "oznaka": "VP", "opis": "Verski praznik" },
+      { "datum": "2027-01-18", "oznaka": "MS", "opis": "Mesecni sastanak" },
+      { "datum": "2027-01-25", "oznaka": "PA", "opis": "PA" }
+    ]
+  },
   "notes": "Ažurirajte ovaj fajl kada se promene podaci o smenama. Povećajte version broj pri svakoj promeni."
 }
