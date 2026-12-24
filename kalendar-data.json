@@ -1,6 +1,6 @@
 {
-  "version": "1.0.24",
-  "lastUpdated": "2026-12-24T11:14:00Z",
+  "version": "1.0.25",
+  "lastUpdated": "2026-12-24T11:24:00Z",
   "shifts": {
     "pocetniDatumiPoSmeni": {
       "0": "2026-08-01",
@@ -27,13 +27,7 @@
       "datum": "2026-12-31",
       "oznaka": "GO",
       "opis": "Godišnji odmor"
-    },
-    {
-      "smena": "D",
-      "datum": "2026-12-31",
-      "oznaka": "GO",
-      "opis": "Godišnji odmor"
-    },
+    },    
     {
       "smena": "C",
       "datum": "2027-01-02",
@@ -63,7 +57,37 @@
       "datum": "2027-01-12",
       "oznaka": "MS",
       "opis": "Mesecni sastanak"
-    }
+    },
+    {
+      "smena": "D",
+      "datum": "2026-12-31",
+      "oznaka": "GO",
+      "opis": "Godišnji odmor"
+    },
+    {
+      "smena": "D",
+      "datum": "2027-01-01",
+      "oznaka": "DP",
+      "opis": "Drzavni pranik"
+    },
+    {
+      "smena": "D",
+      "datum": "2027-01-02",
+      "oznaka": "DP",
+      "opis": "Drzavni pranik"
+    },
+    {
+      "smena": "D",
+      "datum": "2027-01-07",
+      "oznaka": "VP",
+      "opis": "Verski praznik"
+    },
+    {
+      "smena": "D",
+      "datum": "2027-01-18",
+      "oznaka": "MS",
+      "opis": "Mesecni sastanak"
+    },
   ],
   "notes": "Ažurirajte ovaj fajl kada se promene podaci o smenama. Povećajte version broj pri svakoj promeni."
 }
