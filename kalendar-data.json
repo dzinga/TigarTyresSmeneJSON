@@ -26,7 +26,7 @@
     "B": [
       { "datum": "2026-12-31", "oznaka": "GO", "opis": "Godišnji odmor" },
       { "datum": "2027-01-01", "oznaka": "DP", "opis": "Godišnji odmor" },
-      { "datum": "2027-01-07", "oznaka": "VP", "opis": "Verski praznik" }
+      { "datum": "2027-01-07", "oznaka": "VP", "opis": "Verski praznik" },
       { "datum": "2027-01-20", "oznaka": "GO", "opis": "Godišnji odmor" }
     ],
     "C": [
