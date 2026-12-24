@@ -1,6 +1,6 @@
 {
-  "version": "1.0.27",
-  "lastUpdated": "2026-12-24T11:32:00Z",
+  "version": "1.0.28",
+  "lastUpdated": "2026-12-24T13:02:00Z",
   "shifts": {
     "pocetniDatumiPoSmeni": {
       "0": "2026-08-01",
@@ -16,6 +16,18 @@
     }
   },
   "posebniDani": [
+    {
+      "smena": "A",
+      "datum": "2026-12-31",
+      "oznaka": "GO",
+      "opis": "Godišnji odmor"
+    },
+    {
+      "smena": "B",
+      "datum": "2026-12-31",
+      "oznaka": "GO",
+      "opis": "Godišnji odmor"
+    },
     {
       "smena": "C",
       "datum": "2026-12-30",
